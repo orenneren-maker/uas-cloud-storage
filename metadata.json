@@ -1,0 +1,6 @@
+{
+  "name": "Bucket Storage — Cloud Object Storage Institusi Pendidikan",
+  "description": "Aplikasi web manajemen dan simulasi Cloud Bucket Storage untuk institusi pendidikan dengan integrasi Supabase Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
